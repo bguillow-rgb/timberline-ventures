@@ -8,3 +8,6 @@ research/
 # Private platform — lives in its own private repo, NEVER in this public marketing repo
 dna-layer/
 planning/
+plugin-packages/
+reports/
+research_notes/
